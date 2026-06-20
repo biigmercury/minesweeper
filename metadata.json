@@ -1,0 +1,6 @@
+{
+  "name": "Midnight Breach: Sweeper",
+  "description": "An immersive, tactical Cyber Minesweeper game with a themed in-game Intel Analyst that provides deterministic strategic scans, board briefings, and commander debrief commentaries. Runs fully client-side — no server or API key required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
